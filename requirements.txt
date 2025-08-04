@@ -1,0 +1,5 @@
+Flask
+redis
+python-dotenv
+requests
+azure-functions
